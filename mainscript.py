@@ -4,6 +4,23 @@ from dotenv import set_key
 from pathlib import Path
 import pyotp
 import questionary
+import customtkinter
+
+app = customtkinter.CTk()
+app.title("Greeting")
+app.geometry("550x720")
+app.grid_columnconfigure(0, weight=1)
+
+entry = customtkinter.CTkEntry(app, placeholder_text="Your name")
+entry.grid(row=0, column=0, padx=20, pady=(20, 10), sticky="ew")
+button = customtkinter.CTkButton(app, text="Say hello", command=None)
+button.grid(row=1, column=0, padx=20, pady=10, sticky="ew")
+label = customtkinter.CTkLabel(app, text="")
+label.grid(row=2, column=0, padx=20, pady=(10, 20))
+
+
+app.mainloop()
+
 
 print("\033[0;37m▄\033[0;97m▄▄▄▄▄▄▄▄▄▄▄\033[0;37m  \033[0;90m▄\033[0;37m▄\033[0;97m▄▄▄▄▄▄\033[0;37m▄\033[0;90m▄\033[0;37m   \033[0;97m▄▄▄▄\033[0;37m  \033[0;97m▄▄▄▄▄\033[0;37m ▄\033[0;97m▄▄▄▄▄▄▄\033[0;37m     ▄\033[0;97m▄▄▄▄▄▄▄▄▄\033[0;37m    \033[0;97m▄▄▄▄▄▄▄▄▄▄▄▄▄▄\033[0;37m  \033[0;90m▄\033[0;37m▄\033[0;97m▄▄▄▄▄▄\033[0;37m▄\033[0;90m▄\033[0;37m  \033[0;97m▄▄▄▄▄▄▄▄▄▄▄▄▄▄\033[0;37m ▄\033[0;97m▄▄▄▄▄▄▄\033[0;37m    \033[0m")
 print("\033[0;90m▐\033[0;37m███▌   \033[0;97m█▓██\033[0;37m \033[0;90m▐\033[0;37m█\033[0;37;47m \033[0;97;47m▒▀\033[0;90m▌▐\033[0;97;47m▀▒\033[0;37m██\033[0;90m▌\033[0;37m ██\033[0;37;47m \033[0;97;47m▒▀\033[0;37m  \033[0;97;47m▀▒\033[0;37m███ \033[0;90m▐\033[0;37m███▌\033[0;97m▀▀██▓▄\033[0;37m  \033[0;90m▐\033[0;37m███▌\033[0;97m▀▀▀██▓▄\033[0;37m  ▀\033[0;97m▀\033[0;97;47m▓\033[0;97m▀\033[0;90m▐\033[0;37m███▌▀\033[0;97m▀\033[0;97;47m▓\033[0;97m▀\033[0;37m  \033[0;90m▐\033[0;37m█\033[0;37;47m \033[0;97;47m▒▀\033[0;90m▌▐\033[0;97;47m▀▒\033[0;37m██\033[0;90m▌\033[0;37m ▀\033[0;97m▀\033[0;97;47m▓\033[0;97m▀\033[0;90m▐\033[0;37m███▌▀\033[0;97m▀\033[0;97;47m▓\033[0;97m▀\033[0;37m  \033[0;90m▐\033[0;37m███▌▀\033[0;97m▀██▓▄\033[0;37m \033[0m")

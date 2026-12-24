@@ -1,0 +1,33 @@
+QUESTIONARY CHEAT SHEET
+
+# Text Input
+questionary.text("What's your first name").ask()
+
+# Password Input
+questionary.password("What's your secret?").ask()
+
+# (Y/n)
+questionary.confirm("Are you amazed?").ask()
+
+# Pretty Select
+questionary.select(
+    "What do you want to do?",
+    choices=["Order a pizza", "Make a reservation", "Ask for opening hours"],
+).ask()
+
+# Raw Select
+questionary.rawselect(
+    "What do you want to do?",
+    choices=["Order a pizza", "Make a reservation", "Ask for opening hours"],
+).ask()
+
+# Checkbox
+questionary.checkbox(
+    "Select toppings", choices=["foo", "bar", "bazz"]
+).ask()
+
+# Path Select
+questionary.path("Path to the projects version file").ask()
+
+# Press Any Key To Continue
+questionary.press_any_key_to_continue().ask()
